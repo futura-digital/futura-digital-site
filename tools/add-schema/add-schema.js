@@ -114,7 +114,7 @@ function orgNode() {
     url: `${SITE}/`,
     logo: LOGO,
     image: LOGO,
-    description: 'AI receptionists and automated follow up for UK service businesses with 2 to 20 staff.',
+    description: 'AI Office for UK service businesses with 2 to 20 staff: calls answered, work booked, quotes chased and routine admin handled, set up and looked after by Futura Digital.',
     telephone: '+447401392914',
     email: 'info@futuradigital.app',
     address: { '@type': 'PostalAddress', addressRegion: 'Devon', addressCountry: 'GB' },
@@ -125,11 +125,9 @@ function orgNode() {
       '@type': 'OfferCatalog',
       name: 'Futura Digital plans',
       itemListElement: [
-        { '@type': 'Offer', name: '30 day pilot', description: 'AI receptionist and follow up for 30 days, setup included. Live on your existing number within 7 days.', price: '297', priceCurrency: 'GBP' },
-        { '@type': 'Offer', name: 'Monthly plan', description: 'AI receptionist and follow up after the pilot, from £99 a month, month to month.', priceCurrency: 'GBP',
-          priceSpecification: { '@type': 'UnitPriceSpecification', minPrice: '99', priceCurrency: 'GBP', unitText: 'MONTH' } },
-        { '@type': 'Offer', name: 'AI Office', description: 'Job intake, quotes, scheduling and customer updates in one system, from £299 a month plus setup.', priceCurrency: 'GBP',
-          priceSpecification: { '@type': 'UnitPriceSpecification', minPrice: '299', priceCurrency: 'GBP', unitText: 'MONTH' } },
+        { '@type': 'Offer', name: '30 day pilot', description: 'The AI Office front desk on your own number for 30 days, live within 7 days, with a results call on day 30.', price: '297', priceCurrency: 'GBP' },
+        { '@type': 'Offer', name: 'AI Office', description: 'Front desk, speed to lead, quotes and follow up, admin chasing and a morning summary in one system. From £199 a month, setup from £750, month to month.', priceCurrency: 'GBP',
+          priceSpecification: { '@type': 'UnitPriceSpecification', minPrice: '199', priceCurrency: 'GBP', unitText: 'MONTH' } },
       ],
     },
   };
@@ -164,11 +162,11 @@ function buildGraph(file, html, cfg) {
     graph.push({
       '@type': 'Service', '@id': `${canonical}#service`,
       name: title.replace(/\s*\|\s*Futura Digital\s*$/, ''),
-      serviceType: 'AI receptionist',
+      serviceType: 'AI Office front desk',
       provider: { '@id': `${SITE}/#org` },
       areaServed: { '@type': 'Country', name: 'United Kingdom' },
       audience: { '@type': 'BusinessAudience', name: cfg.label },
-      offers: { '@type': 'Offer', name: '30 day pilot', description: '30 days, setup included.', price: '297', priceCurrency: 'GBP' },
+      offers: { '@type': 'Offer', name: '30 day pilot', description: 'The AI Office front desk on your own number for 30 days, with a results call on day 30.', price: '297', priceCurrency: 'GBP' },
     });
   }
 

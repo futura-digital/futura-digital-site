@@ -472,3 +472,5 @@
     line-gap-override: 9.30%;
     size-adjust: 107.5%;
   }
+/* Shorter nav button on small phones */
+@media (max-width: 480px) { .nav-long { display: none; } }
