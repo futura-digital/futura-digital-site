@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Missed Call Calculator: What Missed Calls Cost Your Business | Futura Digital</title>
+<meta name="description" content="Free calculator for UK service businesses. See what missed calls, slow replies and no follow up cost you each month, and how much you could win back.">
+<link rel="canonical" href="https://futuradigital.app/missed-call-calculator">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://futuradigital.app/missed-call-calculator">
+<meta property="og:title" content="Missed Call Calculator: What Missed Calls Cost Your Business | Futura Digital">
+<meta property="og:description" content="Free calculator for UK service businesses. See what missed calls, slow replies and no follow up cost you each month, and how much you could win back.">
+<meta name="theme-color" content="#E56859">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23E56859'/%3E%3Ctext x='16' y='23' font-family='Poppins,Arial,sans-serif' font-weight='700' font-size='19' text-anchor='middle' fill='%23FFFFFF'%3EF%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WebApplication","name":"Missed call calculator","url":"https://futuradigital.app/missed-call-calculator","applicationCategory":"BusinessApplication","operatingSystem":"Any","offers":{"@type":"Offer","price":"0","priceCurrency":"GBP"},"provider":{"@type":"Organization","name":"Futura Digital","url":"https://futuradigital.app/"}}
+</script>
+<link rel="stylesheet" href="/styles.css">
+<style>
+  .calc-hero { padding: 64px 0 8px; }
+  .calc-hero h1 { font-size: clamp(2.2rem, 4.8vw, 3.4rem); max-width: 17ch; }
+  .calc { padding: 32px 0 96px; }
+  .calc-in { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 40px; align-items: start; }
+  .calc-inputs { background: var(--white); border: 1px solid var(--line-2); border-radius: 20px; padding: 30px 32px 14px; }
+  .calc-h { font-size: 1.25rem; letter-spacing: -0.015em; max-width: none; margin-bottom: 10px; }
+  .field { padding: 18px 0; border-top: 1px solid var(--line); }
+  .field label { display: block; font-weight: 600; line-height: 1.35; }
+  .hint { color: var(--muted); font-size: 0.9375rem; margin-top: 2px; }
+  .input-unit { margin-top: 10px; display: flex; align-items: center; border: 1px solid var(--line-2); border-radius: 12px; padding: 0 14px; background: var(--white); }
+  .input-unit:focus-within { border-color: var(--coral-dark); box-shadow: 0 0 0 3px var(--coral-soft); }
+  .input-unit input { border: 0; background: transparent; font: inherit; font-size: 1.25rem; font-weight: 600; color: var(--ink); padding: 12px 0; width: 100%; outline: none; font-variant-numeric: tabular-nums; }
+  .unit { font-size: 1.25rem; font-weight: 600; color: var(--slate-2); margin-right: 6px; }
+  .range-row { margin-top: 12px; display: grid; grid-template-columns: 1fr 64px; gap: 16px; align-items: center; }
+  .range-row input { width: 100%; height: 28px; margin: 0; accent-color: var(--coral-dark); cursor: pointer; }
+  .range-row output { font-weight: 700; font-size: 1.25rem; text-align: right; font-variant-numeric: tabular-nums; }
+  .calc-results { position: sticky; top: 100px; background: var(--slate); color: #fff; border-radius: 20px; padding: 32px; }
+  .calc-results .result-lbl { color: var(--amber); }
+  .big { margin-top: 10px; }
+  .big-num { display: block; font-weight: 700; font-size: clamp(2.8rem, 6vw, 4rem); line-height: 1.05; letter-spacing: -0.035em; font-variant-numeric: tabular-nums; }
+  .big-lbl { display: block; margin-top: 6px; color: #CBD5E0; font-weight: 500; }
+  .r-list { list-style: none; margin: 24px 0 28px; padding: 0; border-top: 1px solid rgba(255, 255, 255, 0.14); }
+  .r-list li { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; padding: 14px 0; border-bottom: 1px solid rgba(255, 255, 255, 0.14); }
+  .r-lbl { order: 1; color: #CBD5E0; }
+  .r-num { order: 2; font-weight: 700; font-size: 1.375rem; font-variant-numeric: tabular-nums; white-space: nowrap; }
+  .r-note { margin-top: 14px; font-size: 0.875rem; color: #A9B4C3; }
+  .calc-results :focus-visible { outline-color: var(--amber); }
+  .calc-send { background: var(--tint); padding: 72px 0; }
+  .send-in { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
+  .send-copy { margin-top: 14px; color: var(--slate-2); max-width: 30em; font-size: 1.0625rem; }
+  .send-form { display: grid; gap: 12px; position: relative; }
+  .send-form input { font: inherit; padding: 14px 16px; border: 1px solid var(--line-2); border-radius: 12px; background: var(--white); color: var(--ink); width: 100%; }
+  .send-form input:focus { outline: none; border-color: var(--coral-dark); box-shadow: 0 0 0 3px var(--coral-soft); }
+  .send-form .btn { justify-self: start; border: 0; cursor: pointer; font-family: inherit; }
+  .send-form .btn:disabled { opacity: 0.7; cursor: default; }
+  .send-msg { min-height: 1.6em; font-weight: 600; }
+  .send-msg.ok { color: var(--ink); }
+  .send-msg.err { color: var(--coral-dark); }
+  .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+  .trap { position: absolute; left: -9999px; top: 0; }
+  .faq-sep { border-top: 1px solid var(--line); }
+  .fire-cta { border-top: 0; padding-top: 0; }
+  .fire-cta .leak { margin-top: 0; }
+  @media (max-width: 860px) {
+    .calc-in, .send-in { grid-template-columns: 1fr; gap: 28px; }
+    .calc-results { position: static; padding: 26px 22px; }
+    .calc-inputs { padding: 24px 20px 8px; }
+    .calc { padding-bottom: 68px; }
+    .calc-send { padding: 56px 0; }
+  }
+</style>
+<script src="/analytics.js"></script>
+<style id="qa-tap-fix">@media (max-width:600px){.hero-alt a[href^="tel:"],p a[href^="tel:"],.topbar a[href^="tel:"]{padding:10px 0}footer a{display:inline-block;padding:10px 0;margin:-10px 0}.faq summary,details summary{padding-top:8px;padding-bottom:8px}}</style>
+<style id="qa-mobile-menu">.nav-toggle{display:none}@media (max-width:960px){.nav-toggle{display:inline-flex;align-items:center;justify-content:center;flex:none;width:44px;height:44px;padding:0;border:1px solid #e7dcd9;border-radius:12px;background:#fff;color:#1f2933;cursor:pointer}.nav-toggle .i-close{display:none}.nav.menu-open .nav-toggle .i-close{display:inline}.nav.menu-open .nav-toggle .i-open{display:none}.nav.menu-open .nav-links{display:flex;flex-direction:column;gap:0;position:absolute;top:100%;left:0;right:0;z-index:60;background:#fff;padding:4px 20px 12px;border-top:1px solid #f1e7e5;box-shadow:0 14px 28px rgba(31,41,51,.10)}.nav.menu-open .nav-links a{display:block;padding:14px 0;font-size:1rem;border-bottom:1px solid #f4eeec}.nav.menu-open .nav-links a:last-child{border-bottom:0}.nav.menu-open .nav-links a.nav-m{display:block}}.nav-links a.nav-m{display:none}@media (max-width:400px){.nav-in{gap:8px}.nav-toggle{width:40px;height:40px}}</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap topbar-in">
+    <div class="topbar-left">
+      <a href="tel:+442045720272"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Hear our AI receptionist: +44 20 4572 0272</a>
+      <a class="hide-sm" href="mailto:info@futuradigital.app"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>info@futuradigital.app</a>
+    </div>
+    <div class="topbar-right">
+    </div>
+  </div>
+</div>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="/"><img src="https://assets.cdn.filesafe.space/qlxAaqfjvbPeEfzYXTPS/media/683990cfadbd8f0487463872.png" alt="Futura Digital" width="137" height="54"></a>
+    <nav class="nav-links" id="main-nav" aria-label="Main">
+      <a href="/#how">How it works</a>
+      <a href="/#try">Try it live</a>
+      <a href="/case-studies">Case studies</a>
+      <a href="/#pricing">Pricing</a><a class="nav-m" href="/ai-office">AI office</a>
+    </nav>
+    <a class="btn btn-sm" href="/book">Book your free call</a>
+  <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path class="i-open" d="M4 7h16M4 12h16M4 17h16"/><path class="i-close" d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+</header>
+
+<main>
+
+  <section class="calc-hero" aria-labelledby="calc-title">
+    <div class="wrap">
+      <h1 id="calc-title">How much are missed calls costing you?</h1>
+      <p class="lede">Put in your own numbers and see what unanswered calls, slow replies and forgotten follow up cost your business every month, and how much of it you could win back.</p>
+    </div>
+  </section>
+
+  <section class="calc" aria-label="Missed call calculator">
+    <div class="wrap calc-in">
+      <form class="calc-inputs" id="calc-form" novalidate>
+        <h2 class="calc-h">Your numbers</h2>
+
+        <div class="field">
+          <label for="leads">Enquiries a month</label>
+          <p class="hint" id="leads-hint">Calls, web forms and messages, all added together</p>
+          <div class="input-unit"><input id="leads" name="leads" type="number" inputmode="numeric" min="0" step="1" value="100" aria-describedby="leads-hint"></div>
+        </div>
+
+        <div class="field">
+          <label for="missed">Enquiries you miss or answer too late</label>
+          <p class="hint" id="missed-hint">Voicemails, forms answered next day, messages nobody replies to</p>
+          <div class="range-row"><input id="missed" name="missed" type="range" min="0" max="100" step="1" value="30" aria-describedby="missed-hint"><output for="missed" id="missed-out">30%</output></div>
+        </div>
+
+        <div class="field">
+          <label for="conv">Enquiries that become paying jobs</label>
+          <p class="hint" id="conv-hint">Your usual win rate when you do get back to someone</p>
+          <div class="range-row"><input id="conv" name="conv" type="range" min="0" max="100" step="1" value="25" aria-describedby="conv-hint"><output for="conv" id="conv-out">25%</output></div>
+        </div>
+
+        <div class="field">
+          <label for="value">Average job value</label>
+          <p class="hint" id="value-hint">What a typical job is worth to you</p>
+          <div class="input-unit"><span class="unit">£</span><input id="value" name="value" type="number" inputmode="numeric" min="0" step="50" value="1500" aria-describedby="value-hint"></div>
+        </div>
+
+        <div class="field">
+          <label for="win">Missed enquiries you could win back</label>
+          <p class="hint" id="win-hint">Your estimate if every enquiry got an instant answer and follow up</p>
+          <div class="range-row"><input id="win" name="win" type="range" min="0" max="100" step="1" value="50" aria-describedby="win-hint"><output for="win" id="win-out">50%</output></div>
+        </div>
+      </form>
+
+      <div class="calc-results" aria-live="polite">
+        <p class="result-lbl">Your result</p>
+        <p class="big"><span class="big-num" id="r-lost">£11,250</span><span class="big-lbl">lost every month to missed enquiries</span></p>
+        <ul class="r-list">
+          <li><span class="r-num" id="r-missed">30</span><span class="r-lbl">missed enquiries a month</span></li>
+          <li><span class="r-num" id="r-month">£5,625</span><span class="r-lbl">you could win back a month</span></li>
+          <li><span class="r-num" id="r-year">£67,500</span><span class="r-lbl">you could win back a year</span></li>
+        </ul>
+        <a class="btn btn-lg" href="/book">Book your free call</a>
+        <p class="r-note">An estimate based only on the numbers you enter.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="calc-send" aria-labelledby="send-title">
+    <div class="wrap send-in">
+      <div>
+        <h2 id="send-title">Not ready to book yet?</h2>
+        <p class="send-copy">Leave your details and Guilherme will look at your numbers and get back to you with where your enquiries are slipping away.</p>
+      </div>
+      <form class="send-form" id="send-form" novalidate>
+        <label class="sr" for="s-name">First name</label>
+        <input id="s-name" name="firstName" type="text" autocomplete="given-name" placeholder="First name" required>
+        <label class="sr" for="s-email">Email address</label>
+        <input id="s-email" name="email" type="email" autocomplete="email" placeholder="Email address" required>
+        <label class="sr" for="s-phone">Phone number (optional)</label>
+        <input id="s-phone" name="phone" type="tel" autocomplete="tel" placeholder="Phone number (optional)">
+        <div class="trap" aria-hidden="true"><label for="s-company">Company</label><input id="s-company" name="company" type="text" tabindex="-1" autocomplete="off"></div>
+        <button class="btn btn-lg" type="submit">Send my numbers</button>
+        <p class="send-msg" id="send-msg" role="status"></p>
+      </form>
+    </div>
+  </section>
+
+  <section class="how" aria-labelledby="how-title">
+    <div class="wrap">
+      <h2 id="how-title">How the calculator works</h2>
+      <ol class="steps">
+        <li>
+          <span class="num" aria-hidden="true">1</span>
+          <h3>Missed enquiries</h3>
+          <p>Your monthly enquiries multiplied by the share you miss or answer too late.</p>
+        </li>
+        <li>
+          <span class="num" aria-hidden="true">2</span>
+          <h3>Lost revenue</h3>
+          <p>Missed enquiries multiplied by your win rate and your average job value.</p>
+        </li>
+        <li>
+          <span class="num" aria-hidden="true">3</span>
+          <h3>Revenue you could win back</h3>
+          <p>Lost revenue multiplied by the share you think you could win back, per month and per year.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="who faq-sep" aria-labelledby="faq-title">
+    <div class="wrap who-in">
+      <div>
+        <h2 id="faq-title">Questions about the numbers</h2>
+        <p class="who-line">Straight answers, no sales patter.</p>
+      </div>
+      <ul class="who-list">
+        <li><strong>How accurate is this?</strong><span class="sub">It's an estimate built only from the numbers you enter. Nothing is assumed about your business that you can't see and change.</span></li>
+        <li><strong>What counts as a missed enquiry?</strong><span class="sub">Any call that goes to voicemail, a web form answered the next day, or a message nobody replies to.</span></li>
+        <li><strong>How do you win them back?</strong><span class="sub">An AI receptionist answers every call 24/7, qualifies the enquiry and books it into your diary. Automated follow up chases every enquiry and quote by text and email.</span></li>
+        <li><strong>What does it cost?</strong><span class="sub">Start with a 30 day pilot for £297, setup included. After that, plans start from £99 a month, month to month. The exact price depends on your call volume and setup, and you'll get a clear quote on your free call.</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="results fire-cta" aria-label="Book your free call">
+    <div class="wrap">
+      <div class="leak">
+        <div>
+          <h3>Find out where your enquiries are leaking</h3>
+          <p>Free Lead Leak Check on your free call: we look at your Google Business Profile, missed calls and follow up, and show you exactly where leads slip away.</p>
+        </div>
+        <a class="btn btn-lg" href="/book">Book your free call</a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-in">
+      <div>
+        <a class="brand" href="/"><img src="https://assets.cdn.filesafe.space/qlxAaqfjvbPeEfzYXTPS/media/683990cfadbd8f0487463872.png" alt="Futura Digital" width="122" height="48" loading="lazy"></a>
+        <p>We help businesses capture, qualify and convert more of the leads they already get, without adding headcount.</p>
+      </div>
+      <div class="foot-links">
+        <a href="tel:+447401392914">+44 7401 392914</a>
+        <a href="mailto:info@futuradigital.app">info@futuradigital.app</a>
+        <a href="/book">Book your free call</a>
+        <a href="/case-studies">Case studies</a>
+        <a href="/missed-call-calculator">Missed call calculator</a>
+      </div>
+      <div class="foot-links">
+        <a href="/privacy">Privacy policy</a>
+        <a href="/terms-and-conditions">Terms and conditions</a>
+      </div>
+    </div>
+    <p class="legal">© 2026 Futura Digital App Ltd. Based in Devon, working with service businesses across the UK.</p>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var $ = function (id) { return document.getElementById(id); };
+    var gbp = new Intl.NumberFormat("en-GB", { style: "currency", currency: "GBP", maximumFractionDigits: 0 });
+    var whole = new Intl.NumberFormat("en-GB", { maximumFractionDigits: 0 });
+    var state = {};
+    function val(id) { var n = parseFloat($(id).value); return isFinite(n) && n > 0 ? n : 0; }
+    function pct(id) { return Math.min(100, val(id)) / 100; }
+    function calc() {
+      var leads = val("leads"), missedRate = pct("missed"), conv = pct("conv"), value = val("value"), win = pct("win");
+      var missed = leads * missedRate;
+      var lost = missed * conv * value;
+      var back = lost * win;
+      state = {
+        leads_per_month: leads,
+        missed_lead_percentage: Math.round(missedRate * 100),
+        conversion_rate: Math.round(conv * 100),
+        average_job_value: value,
+        recovery_rate: Math.round(win * 100),
+        lost_revenue_per_month: Math.round(lost),
+        recovered_revenue_per_month: Math.round(back),
+        annual_revenue_uplift: Math.round(back * 12)
+      };
+      $("missed-out").textContent = state.missed_lead_percentage + "%";
+      $("conv-out").textContent = state.conversion_rate + "%";
+      $("win-out").textContent = state.recovery_rate + "%";
+      $("r-lost").textContent = gbp.format(lost);
+      $("r-missed").textContent = whole.format(missed);
+      $("r-month").textContent = gbp.format(back);
+      $("r-year").textContent = gbp.format(back * 12);
+    }
+    $("calc-form").addEventListener("input", calc);
+    $("calc-form").addEventListener("submit", function (e) { e.preventDefault(); });
+    calc();
+
+    var form = $("send-form"), msg = $("send-msg"), btn = form.querySelector("button");
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var data = { firstName: form.firstName.value, email: form.email.value, phone: form.phone.value, company: form.company.value };
+      if (!data.firstName.trim() || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(data.email.trim())) {
+        msg.className = "send-msg err";
+        msg.textContent = "Please add your first name and a valid email address.";
+        return;
+      }
+      Object.keys(state).forEach(function (k) { data[k] = state[k]; });
+      btn.disabled = true;
+      btn.textContent = "Sending";
+      fetch("/api/submit", { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(data) })
+        .then(function (r) { if (!r.ok) throw new Error("failed"); })
+        .then(function () {
+          form.reset();
+          msg.className = "send-msg ok";
+          msg.textContent = "Thanks, your numbers are with Guilherme. He'll be in touch soon.";
+          btn.textContent = "Sent";
+        })
+        .catch(function () {
+          msg.className = "send-msg err";
+          msg.textContent = "That didn't send. Please try again, or ring +44 7401 392914.";
+          btn.disabled = false;
+          btn.textContent = "Send my numbers";
+        });
+    });
+  })();
+</script>
+<script id="qa-mobile-menu-js">(function(){var h=document.querySelector("header.nav"),b=h&&h.querySelector(".nav-toggle");if(!b)return;function set(o){h.classList.toggle("menu-open",o);b.setAttribute("aria-expanded",o?"true":"false");b.setAttribute("aria-label",o?"Close menu":"Open menu");}b.addEventListener("click",function(){set(!h.classList.contains("menu-open"));});h.querySelectorAll(".nav-links a").forEach(function(a){a.addEventListener("click",function(){set(false);});});document.addEventListener("keydown",function(e){if(e.key==="Escape")set(false);});document.addEventListener("click",function(e){if(!h.contains(e.target))set(false);});})();</script>
+</body>
+</html>

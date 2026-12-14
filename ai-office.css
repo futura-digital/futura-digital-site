@@ -1,0 +1,41 @@
+/* AI office pages: add to styles.css when these pages ship */
+.ladder{list-style:none;margin:48px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;align-items:stretch}
+.rung{display:flex;flex-direction:column;background:var(--white);border:1px solid var(--line-2);border-radius:20px;padding:28px 24px}
+.rung.pick{border:2px solid var(--coral);box-shadow:0 30px 60px -36px rgba(229,104,89,.55)}
+.rung-step{font-size:.8125rem;font-weight:600;color:var(--coral-dark)}
+.rung h3{margin-top:6px}
+.rung-price{margin-top:14px;font-weight:700;font-size:1.75rem;letter-spacing:-.03em;line-height:1.15}
+.rung-price small{display:block;font-size:.875rem;font-weight:500;letter-spacing:0;color:var(--muted);margin-top:4px}
+.rung p{margin-top:14px;color:var(--slate-2);font-size:.96875rem}
+.rung .incl ul{margin:14px 0 0}.rung .incl li{font-size:.9375rem}
+.rung-cta{margin-top:auto;padding-top:22px}
+.rung-cta a{font-weight:700;color:var(--coral-dark);text-underline-offset:3px}
+.rules{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:48px}
+.rule{background:var(--white);border:1px solid var(--line-2);border-radius:20px;padding:28px 26px}
+.rule h3{font-size:1.125rem}
+.rule ul{list-style:none;margin:14px 0 0;padding:0}
+.rule li{padding:8px 0;border-top:1px solid var(--line);color:var(--slate-2);font-size:.96875rem}
+.rule-tag{display:inline-block;font-size:.8125rem;font-weight:600;border-radius:999px;padding:.3em .85em;margin-bottom:12px}
+.t-go{background:var(--coral-soft);color:var(--coral-dark)}.t-ask{background:#FFF1CC;color:#7A4E00}.t-no{background:var(--grey-soft);color:var(--slate-2)}
+.rules-foot{margin-top:28px;font-weight:600}
+.dept{list-style:none;margin:48px 0 0;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 56px}
+.dept li{display:grid;grid-template-columns:38px 1fr;gap:16px;padding:20px 0;border-top:1px solid var(--line-2)}
+.dept strong{display:block;font-size:1.0625rem;font-weight:600}.dept .sub{display:block;color:var(--muted)}
+.dept .ico{background:var(--coral-soft);color:var(--coral-dark)}
+.offices{display:grid;grid-template-columns:1fr 1fr;gap:32px;margin-top:48px}
+.office{display:flex;flex-direction:column;background:var(--slate);color:#fff;border-radius:20px;padding:34px 32px;text-decoration:none;transition:transform .15s ease}
+.office:hover{transform:translateY(-3px)}
+.office .case-tag{background:rgba(255,255,255,.12);color:#fff}
+.office h3{margin-top:18px;font-size:1.5rem}
+.office p{margin-top:12px;color:#CBD5E0}
+.office .go{margin-top:auto;padding-top:24px;font-weight:700;color:var(--amber)}
+.example-note{margin-top:12px;font-size:.8125rem;color:var(--muted)}
+.price-row{margin-top:40px;background:var(--white);border:1px solid var(--coral);border-radius:20px;padding:36px 40px;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.price-row .rung-price{font-size:clamp(1.8rem,3.4vw,2.4rem);margin-top:0}
+.price-row p{margin-top:14px;color:var(--slate-2)}
+.price-row .btn{margin-top:24px}
+.price-row .incl h3{font-size:1.0625rem}
+.price-row .incl ul{margin:8px 0 0}
+@media (max-width:1020px){.ladder{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:860px){.rules,.offices,.dept,.price-row{grid-template-columns:1fr}.dept{gap:0}.price-row{padding:28px 24px;gap:28px}}
+@media (max-width:560px){.ladder{grid-template-columns:1fr}}

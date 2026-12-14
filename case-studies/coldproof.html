@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ColdProof case study | Futura Digital</title>
+<meta name="description" content="How we rebuilt the website and Google profile of ColdProof, a Passivhaus retrofit consultant in Salford, so homeowners can see what Eric does and get in touch.">
+<link rel="canonical" href="https://futuradigital.app/case-studies/coldproof">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://futuradigital.app/case-studies/coldproof">
+<meta property="og:title" content="ColdProof case study | Futura Digital">
+<meta property="og:description" content="A website and Google profile that show what a Passivhaus retrofit consultant actually does.">
+<meta property="og:image" content="https://cdn.jsdelivr.net/gh/futura-digital/futura-digital-site@0cb6f8cd7115d6f99d187f7526c128ec656c62e9/coldproof/after-desktop.webp">
+<meta name="theme-color" content="#E56859">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23E56859'/%3E%3Ctext x='16' y='23' font-family='Poppins,Arial,sans-serif' font-weight='700' font-size='19' text-anchor='middle' fill='%23FFFFFF'%3EF%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+<style>
+  .results-page { border-top: 0; padding: 48px 0 24px; }
+  .results-page h1 { font-size: clamp(2.1rem, 4.4vw, 3rem); max-width: 22ch; }
+  .cs-back { display: inline-block; margin-bottom: 20px; font-weight: 600; font-size: 0.95rem; color: #B9473A; text-decoration: none; }
+  .cs-back:hover { text-decoration: underline; }
+  .cs-was { display: block; margin-top: 2px; font-size: 0.85rem; font-weight: 400; color: #4B5563; }
+  .cs-block { padding: 8px 0 24px; }
+  .cs-head { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; margin-bottom: 18px; }
+  .cs-head h2 { margin: 0; font-size: 1.45rem; }
+  .cs-toggle { display: flex; gap: 6px; background: #F1F3F5; padding: 5px; border-radius: 999px; }
+  .cs-toggle button { border: 0; border-radius: 999px; padding: 10px 18px; min-height: 44px; font: 600 0.9rem Poppins, system-ui, sans-serif; background: transparent; color: #3E4A59; cursor: pointer; }
+  .cs-toggle button[aria-pressed="true"] { background: #1D252C; color: #fff; }
+  .cs-pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; }
+  .cs-pair figure { margin: 0; display: flex; flex-direction: column; gap: 10px; }
+  .cs-pair figcaption { font-size: 0.9rem; font-weight: 600; color: #4B5563; }
+  .cs-pair figcaption.after { color: #B9473A; }
+  .cs-pair figcaption span { font-weight: 400; color: #4B5563; }
+  .cs-pair img { width: 100%; height: auto; display: block; border: 1px solid #E6E8EB; border-radius: 12px; }
+  .cs-pair.phone { grid-template-columns: repeat(2, minmax(0, 260px)); justify-content: center; }
+  .cs-pair.phone img { border-radius: 18px; }
+  .cs-quote { margin: 8px 0 0; background: #F8F9FA; border-radius: 16px; padding: 28px 32px; }
+  .cs-quote p { margin: 12px 0 0; font-size: 1.15rem; line-height: 1.6; font-weight: 500; color: #1D252C; }
+  .cs-quote cite { display: block; margin-top: 12px; font-style: normal; font-size: 0.95rem; color: #4B5563; }
+  .cs-quote cite strong { color: #1D252C; }
+  .cs-foot { display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; margin-top: 24px; }
+  .cs-note { margin: 10px 0 0; font-size: 0.9rem; color: #4B5563; }
+  [hidden] { display: none !important; }
+  @media (max-width: 600px) { .cs-pair, .cs-pair.phone { grid-template-columns: minmax(0, 1fr); } .cs-quote { padding: 22px; } }
+</style>
+<script src="/analytics.js"></script>
+<style id="qa-tap-fix">@media (max-width:600px){.hero-alt a[href^="tel:"],p a[href^="tel:"],.topbar a[href^="tel:"]{padding:10px 0}footer a{display:inline-block;padding:10px 0;margin:-10px 0}.faq summary,details summary{padding-top:8px;padding-bottom:8px}}</style>
+<style id="qa-mobile-menu">.nav-toggle{display:none}@media (max-width:960px){.nav-toggle{display:inline-flex;align-items:center;justify-content:center;flex:none;width:44px;height:44px;padding:0;border:1px solid #e7dcd9;border-radius:12px;background:#fff;color:#1f2933;cursor:pointer}.nav-toggle .i-close{display:none}.nav.menu-open .nav-toggle .i-close{display:inline}.nav.menu-open .nav-toggle .i-open{display:none}.nav.menu-open .nav-links{display:flex;flex-direction:column;gap:0;position:absolute;top:100%;left:0;right:0;z-index:60;background:#fff;padding:4px 20px 12px;border-top:1px solid #f1e7e5;box-shadow:0 14px 28px rgba(31,41,51,.10)}.nav.menu-open .nav-links a{display:block;padding:14px 0;font-size:1rem;border-bottom:1px solid #f4eeec}.nav.menu-open .nav-links a:last-child{border-bottom:0}.nav.menu-open .nav-links a.nav-m{display:block}}.nav-links a.nav-m{display:none}@media (max-width:400px){.nav-in{gap:8px}.nav-toggle{width:40px;height:40px}}</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap topbar-in">
+    <div class="topbar-left">
+      <a href="tel:+442045720272"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>Hear our AI receptionist: +44 20 4572 0272</a>
+      <a class="hide-sm" href="mailto:info@futuradigital.app"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>info@futuradigital.app</a>
+    </div>
+    <div class="topbar-right">
+    </div>
+  </div>
+</div>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a class="brand" href="/"><img src="https://assets.cdn.filesafe.space/qlxAaqfjvbPeEfzYXTPS/media/683990cfadbd8f0487463872.png" alt="Futura Digital" width="137" height="54"></a>
+    <nav class="nav-links" id="main-nav" aria-label="Main">
+      <a href="/#how">How it works</a>
+      <a href="/#try">Try it live</a>
+      <a href="/case-studies" aria-current="page">Case studies</a>
+      <a href="/#pricing">Pricing</a><a class="nav-m" href="/ai-office">AI office</a>
+    </nav>
+    <a class="btn btn-sm" href="/book">Book your free call</a>
+  <button class="nav-toggle" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path class="i-open" d="M4 7h16M4 12h16M4 17h16"/><path class="i-close" d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+</header>
+
+<main>
+  <section class="results results-page" aria-labelledby="t">
+    <div class="wrap">
+      <a class="cs-back" href="/case-studies">Back to all case studies</a>
+      <h1 id="t">ColdProof: a website that shows what Eric actually does</h1>
+      <p class="section-lede">A Passivhaus retrofit consultant in Salford. We rebuilt his website and his Google profile so homeowners and architects can see what he does and get in touch.</p>
+      <div class="result-grid">
+        <article class="result">
+          <div class="result-body">
+            <span class="case-tag">Website and Google profile</span>
+            <h3>ColdProof, Salford</h3>
+            <dl class="result-facts">
+              <div>
+                <dt>Problem</dt>
+                <dd>Eric Fewster is a Certified Passive House Consultant and AECB certifier. His old site opened with a general line about energy modelling, his project write ups were hidden from Google, and his Google profile had barely changed since 2016. Google had even filled in his services for him.</dd>
+              </div>
+              <div>
+                <dt>What we built</dt>
+                <dd>
+                  <ul class="case-list">
+                    <li>A new site in Eric's own voice that leads with what he does: survey, model, then a plan contractors can price</li>
+                    <li>A page for each specialist service, from WUFI moisture analysis to AECB certification</li>
+                    <li>His project write ups opened up to Google and linked from the matching services</li>
+                    <li>His Google profile rebuilt with his real services, categories, description and posts</li>
+                    <li>Every enquiry form, phone tap and email click now tracked by page, with no cookies</li>
+                  </ul>
+                </dd>
+              </div>
+            </dl>
+          </div>
+          <div class="result-stats">
+            <p class="result-lbl">What changed</p>
+            <ul class="stats">
+              <li><span class="stat-num">48</span><span class="stat-lbl">project pages now open to Google<span class="cs-was">Before: hidden from search</span></span></li>
+              <li><span class="stat-num">11</span><span class="stat-lbl">real services on his Google profile<span class="cs-was">Before: 4 that Google had set itself</span></span></li>
+              <li><span class="stat-num">Every</span><span class="stat-lbl">enquiry, call and email now counted<span class="cs-was">So the January report shows which pages bring work in</span></span></li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="cs-block" aria-labelledby="ba">
+    <div class="wrap">
+      <div class="cs-head">
+        <h2 id="ba">Before and after</h2>
+        <div class="cs-toggle" role="group" aria-label="Choose a view">
+          <button type="button" data-view="desktop" aria-pressed="true">Desktop</button>
+          <button type="button" data-view="phone" aria-pressed="false">Phone</button>
+        </div>
+      </div>
+      <div class="cs-pair" data-panel="desktop">
+        <figure>
+          <figcaption>Before <span>(July 2026)</span></figcaption>
+          <img src="https://cdn.jsdelivr.net/gh/futura-digital/futura-digital-site@0cb6f8cd7115d6f99d187f7526c128ec656c62e9/coldproof/before-desktop.webp" alt="The old ColdProof homepage: a grey box saying Passivhaus expertise for low carbon retrofit and renovation" width="1100" height="694" loading="lazy">
+        </figure>
+        <figure>
+          <figcaption class="after">After <span>(live since 26 November 2026)</span></figcaption>
+          <img src="https://cdn.jsdelivr.net/gh/futura-digital/futura-digital-site@0cb6f8cd7115d6f99d187f7526c128ec656c62e9/coldproof/after-desktop.webp" alt="The new ColdProof homepage: Retrofit plans based on evidence, not guesswork, with buttons to discuss a project" width="1100" height="694" loading="lazy">
+        </figure>
+      </div>
+      <div class="cs-pair phone" data-panel="phone" hidden>
+        <figure>
+          <figcaption>Before <span>(July 2026)</span></figcaption>
+          <img src="https://cdn.jsdelivr.net/gh/futura-digital/futura-digital-site@0cb6f8cd7115d6f99d187f7526c128ec656c62e9/coldproof/before-phone.webp" alt="The old ColdProof homepage on a phone" width="375" height="844" loading="lazy">
+        </figure>
+        <figure>
+          <figcaption class="after">After <span>(live now)</span></figcaption>
+          <img src="https://cdn.jsdelivr.net/gh/futura-digital/futura-digital-site@0cb6f8cd7115d6f99d187f7526c128ec656c62e9/coldproof/after-phone.webp" alt="The new ColdProof homepage on a phone" width="375" height="844" loading="lazy">
+        </figure>
+      </div>
+
+      <blockquote class="cs-quote">
+        <svg role="img" aria-label="Five star Google review" width="112" height="20" viewBox="0 0 112 20"><g fill="#FFAF00"><path d="M10 1l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 14.6 4.6 17.5l1.2-6L1.3 7.3l6.1-.7z"/><path transform="translate(23 0)" d="M10 1l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 14.6 4.6 17.5l1.2-6L1.3 7.3l6.1-.7z"/><path transform="translate(46 0)" d="M10 1l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 14.6 4.6 17.5l1.2-6L1.3 7.3l6.1-.7z"/><path transform="translate(69 0)" d="M10 1l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 14.6 4.6 17.5l1.2-6L1.3 7.3l6.1-.7z"/><path transform="translate(92 0)" d="M10 1l2.6 5.6 6.1.7-4.5 4.2 1.2 6L10 14.6 4.6 17.5l1.2-6L1.3 7.3l6.1-.7z"/></g></svg>
+        <p>&ldquo;I think the key advantage of working with Guy is that he is able to communicate and remembers the small details. &hellip; he understood my work and context very well, which meant he was good at suggesting content / layout or how things might be presented.&rdquo;</p>
+        <cite><strong>Eric Fewster</strong>, ColdProof. Google review</cite>
+      </blockquote>
+
+      <div class="cs-foot">
+        <ul class="case-tools" aria-label="Tools used">
+          <li>WordPress</li><li>Elementor</li><li>Google Business Profile</li><li>Search Console</li><li>PostHog</li>
+        </ul>
+        <a href="https://coldproof.co.uk/" rel="noopener">See the live site at coldproof.co.uk</a>
+      </div>
+      <p class="cs-note">Live since 26 November 2026. We'll add the enquiry numbers here after the January report.</p>
+
+      <div class="leak">
+        <div>
+          <h3>Find out where your enquiries are leaking</h3>
+          <p>Free Lead Leak Check: we look at your Google Business Profile, missed calls and follow up, and show you exactly where leads slip away.</p>
+        </div>
+        <a class="btn btn-lg" href="/book">Book your free call</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="foot-in">
+      <div>
+        <a class="brand" href="/"><img src="https://assets.cdn.filesafe.space/qlxAaqfjvbPeEfzYXTPS/media/683990cfadbd8f0487463872.png" alt="Futura Digital" width="122" height="48" loading="lazy"></a>
+        <p>We help businesses capture, qualify and convert more of the leads they already get, without adding headcount.</p>
+      </div>
+      <div class="foot-links">
+        <a href="tel:+447401392914">+44 7401 392914</a>
+        <a href="mailto:info@futuradigital.app">info@futuradigital.app</a>
+        <a href="/book">Book your free call</a>
+        <a href="/case-studies">Case studies</a>
+        <a href="/missed-call-calculator">Missed call calculator</a>
+      </div>
+      <div class="foot-links">
+        <a href="/privacy">Privacy policy</a>
+        <a href="/terms-and-conditions">Terms and conditions</a>
+      </div>
+    </div>
+    <p class="legal">© 2026 Futura Digital App Ltd. Based in Devon, working with service businesses across the UK.</p>
+  </div>
+</footer>
+<script>
+  (function () {
+    var buttons = document.querySelectorAll('.cs-toggle button');
+    buttons.forEach(function (b) {
+      b.addEventListener('click', function () {
+        var v = b.getAttribute('data-view');
+        buttons.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+        document.querySelectorAll('[data-panel]').forEach(function (p) { p.hidden = p.getAttribute('data-panel') !== v; });
+      });
+    });
+  })();
+</script>
+<script id="qa-mobile-menu-js">(function(){var h=document.querySelector("header.nav"),b=h&&h.querySelector(".nav-toggle");if(!b)return;function set(o){h.classList.toggle("menu-open",o);b.setAttribute("aria-expanded",o?"true":"false");b.setAttribute("aria-label",o?"Close menu":"Open menu");}b.addEventListener("click",function(){set(!h.classList.contains("menu-open"));});h.querySelectorAll(".nav-links a").forEach(function(a){a.addEventListener("click",function(){set(false);});});document.addEventListener("keydown",function(e){if(e.key==="Escape")set(false);});document.addEventListener("click",function(e){if(!h.contains(e.target))set(false);});})();</script>
+</body>
+</html>

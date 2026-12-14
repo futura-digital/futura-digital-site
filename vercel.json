@@ -1,0 +1,91 @@
+{
+  "framework": null,
+  "cleanUrls": true,
+  "redirects": [
+    {
+      "source": "/property-maintenance",
+      "destination": "/ai-office/property-maintenance",
+      "permanent": true
+    },
+    {
+      "source": "/home",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/home-page-2",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/services_",
+      "destination": "/#how",
+      "permanent": true
+    },
+    {
+      "source": "/about_",
+      "destination": "/case-studies",
+      "permanent": true
+    },
+    {
+      "source": "/contacts_",
+      "destination": "/book",
+      "permanent": true
+    },
+    {
+      "source": "/schedule-page",
+      "destination": "/book",
+      "permanent": true
+    },
+    {
+      "source": "/seo-consultant-6192",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/seo-services-3210",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/ppm-services-3043",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/terms",
+      "destination": "/terms-and-conditions",
+      "permanent": true
+    },
+    {
+      "source": "/wasted-spend",
+      "destination": "https://pages.futuradigital.app/wasted-spend",
+      "permanent": false
+    },
+    {
+      "source": "/ai-for-accountants",
+      "destination": "https://pages.futuradigital.app/ai-for-accountants",
+      "permanent": false
+    },
+    {
+      "source": "/thank-you",
+      "destination": "https://pages.futuradigital.app/thank-you",
+      "permanent": false
+    },
+    {
+      "source": "/blog",
+      "destination": "https://pages.futuradigital.app/blog",
+      "permanent": false
+    },
+    {
+      "source": "/blog/:path*",
+      "destination": "https://pages.futuradigital.app/blog/:path*",
+      "permanent": false
+    },
+    {
+      "source": "/post/:path*",
+      "destination": "https://pages.futuradigital.app/post/:path*",
+      "permanent": false
+    }
+  ]
+}
