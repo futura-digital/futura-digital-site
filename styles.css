@@ -14,7 +14,7 @@
     --amber: #FFAF00;
     --amber-dark: #F09F00;
     --grey-soft: #EEF0F3;
-    --font: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    --font: "Poppins", "Poppins Fallback", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
     --wrap: 1160px;
   }
 
@@ -438,4 +438,37 @@
     .stats { grid-template-columns: 1fr; gap: 0; }
     .stats li + li { border-left: 0; padding-left: 0; border-top: 1px solid var(--line-2); }
     .leak .btn { white-space: normal; text-align: center; }
+  }
+
+  /* Breadcrumbs and page meta (GEO). Sits in normal flow, no late-loading content. */
+  .crumbs.wrap { padding-top: 16px; font-size: 0.8125rem; line-height: 1.5; color: var(--muted); }
+  .crumbs.wrap ol { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+  .crumbs.wrap li + li::before { content: "/"; margin-right: 6px; opacity: 0.6; }
+  .crumbs.wrap a { color: var(--coral-dark); text-underline-offset: 3px; }
+  .crumbs.wrap [aria-current] { color: var(--slate-2); font-weight: 500; }
+  .page-meta.wrap { padding-top: 0; padding-bottom: 48px; font-size: 0.875rem; line-height: 1.6; color: var(--muted); }
+  .page-meta .pm-byline { padding-top: 24px; border-top: 1px solid var(--line); }
+  .page-meta .pm-row { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; margin-top: 10px; }
+  .page-meta .pm-label { font-weight: 600; color: var(--slate-2); }
+  .page-meta ul { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: 4px 16px; }
+  .page-meta a { color: var(--coral-dark); text-underline-offset: 3px; }
+
+  /* Size-matched fallback for Poppins, so text does not reflow when the web font arrives (CLS). */
+  @font-face {
+    font-family: "Poppins Fallback";
+    src: local("Arial"), local("ArialMT"), local("Liberation Sans"), local("Arimo");
+    font-weight: 100 500;
+    ascent-override: 93.62%;
+    descent-override: 31.21%;
+    line-gap-override: 8.92%;
+    size-adjust: 112.16%;
+  }
+  @font-face {
+    font-family: "Poppins Fallback";
+    src: local("Arial Bold"), local("Arial-BoldMT"), local("Liberation Sans Bold"), local("Arimo Bold");
+    font-weight: 600 900;
+    ascent-override: 97.67%;
+    descent-override: 32.56%;
+    line-gap-override: 9.30%;
+    size-adjust: 107.5%;
   }

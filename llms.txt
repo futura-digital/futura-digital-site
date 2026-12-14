@@ -1,0 +1,48 @@
+# Futura Digital
+
+> Futura Digital App Ltd is a UK company, based in Devon, that sets up AI receptionists and automated follow up for UK service businesses with 2 to 20 staff. The AI receptionist answers every call in the business's name, qualifies the enquiry, books it into the diary and texts the owner a summary, all on the number the business already has.
+
+## Key facts
+
+- 30 day pilot: £297 one off, setup included, live on your existing number within 7 days.
+- After the pilot: from £99 a month, month to month, no contract. Cancel any time.
+- AI Office (job intake, quotes, scheduling and customer updates): from £299 a month plus setup.
+- Callers are told they are speaking to an AI, and everything is handled in line with UK GDPR.
+- Demo line (ring it and hear the AI receptionist): +44 20 4572 0272
+- Business line: +44 7401 392914
+- Email: info@futuradigital.app
+- Book a free 30 minute call: https://futuradigital.app/book
+
+## Core pages
+
+- [Home](https://futuradigital.app/): AI receptionists and follow up that answer every enquiry, with the 30 day pilot, pricing and FAQs.
+- [AI Office](https://futuradigital.app/ai-office): An AI office that answers enquiries, takes in jobs, sends quotes, books the work and chases what goes quiet.
+- [Missed call calculator](https://futuradigital.app/missed-call-calculator): Work out what missed calls cost your business.
+- [Case studies](https://futuradigital.app/case-studies): What changed for clients when no enquiry got missed.
+- [Book your free call](https://futuradigital.app/book): A free 30 minute call with Guilherme, no obligation.
+
+## By industry
+
+- [Fire safety](https://futuradigital.app/fire-safety): Never miss another fire safety enquiry.
+- [Bike shops](https://futuradigital.app/bike-shops): Never miss another workshop booking.
+- [Field service](https://futuradigital.app/field-service): Every call answered, even when the office is flat out.
+- [Self storage](https://futuradigital.app/self-storage): Never lose another storage enquiry to voicemail.
+- [Couriers and logistics](https://futuradigital.app/logistics): Answer every urgent delivery call first.
+- [Solar installers](https://futuradigital.app/solar): Never lose another solar enquiry to voicemail.
+- [Heat pump installers](https://futuradigital.app/heat-pumps): Every heat pump enquiry answered and booked.
+- [Plumbing and heating firms](https://futuradigital.app/plumbers): Never miss another plumbing job.
+- [Roofers](https://futuradigital.app/roofers): Never miss another roofing enquiry.
+- [Electrical testing firms](https://futuradigital.app/electrical-compliance): Every EICR and PAT testing enquiry, answered and booked.
+- [Health and safety consultancies](https://futuradigital.app/health-and-safety): Every new client enquiry answered, even mid audit.
+- [Mortgage brokers](https://futuradigital.app/mortgage-brokers): Reach every mortgage enquiry before it goes cold.
+- [Locksmiths](https://futuradigital.app/locksmiths): Answer every lockout call, day or night.
+- [Accountants](https://futuradigital.app/accountants): Get records in on time, and every call answered.
+- [Cleaning companies](https://futuradigital.app/cleaning-companies): Win more cleaning contracts from the calls you already get.
+- [AI Office for roofers](https://futuradigital.app/ai-office/roofing): The AI office for roofers and building contractors.
+- [AI Office for property maintenance](https://futuradigital.app/ai-office/property-maintenance): The AI office for property maintenance contractors.
+
+## Optional
+
+- [ColdProof case study](https://futuradigital.app/case-studies/coldproof): How we rebuilt the website and Google profile of ColdProof, a Passivhaus retrofit consultant in Salford.
+- [Privacy policy](https://futuradigital.app/privacy): How Futura Digital App Ltd collects, uses and protects personal information under UK GDPR.
+- [Terms and conditions](https://futuradigital.app/terms-and-conditions)
