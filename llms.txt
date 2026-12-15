@@ -10,7 +10,7 @@
 - Demo line (ring it and hear the AI Office front desk): +44 20 4572 0272
 - Business line: +44 7401 392914
 - Email: info@futuradigital.app
-- Book a 20 minute leak check: https://futuradigital.app/book
+- Book a 30 minute leak check: https://futuradigital.app/book
 
 ## Core pages
 
@@ -18,7 +18,7 @@
 - [AI Office](https://futuradigital.app/ai-office): An AI office that answers enquiries, takes in jobs, sends quotes, books the work and chases what goes quiet.
 - [Missed call calculator](https://futuradigital.app/missed-call-calculator): Work out what missed calls cost your business.
 - [Case studies](https://futuradigital.app/case-studies): What changed for clients when no enquiry got missed.
-- [Book a 20 minute leak check](https://futuradigital.app/book): A free call with Guilherme, no obligation.
+- [Book a 30 minute leak check](https://futuradigital.app/book): A free call with Guilherme, no obligation.
 
 ## By industry
 
